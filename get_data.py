@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-HEADERS = {'cookie': f'{os.getenv("SESSION")};'}
+HEADERS = {'cookie': f'session={os.getenv("SESSION")};'}
 YEAR = os.getenv("YEAR")
 
 
